@@ -23,10 +23,12 @@ In the left view, double click src and default package in the generated project,
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/6.png)
 ### 2.1.3 Application Download
 Right-click on your project tree in left view, select Josh VM->Application Download item, open download dialog window.
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/7.png) 
 When click "download", as shown below, input your COM port name (e.g. COM4 in my case). 
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/8.png)
 Click OK button, Console view in the PC will show some trace log, and when downloading finished, it'll finally reminder to reset the board.
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/8.png)
+
 ### 2.1.4 Application Run
 Right-click on your project tree in left view, select Josh VM->Application Run, open Run dialog window.
  
