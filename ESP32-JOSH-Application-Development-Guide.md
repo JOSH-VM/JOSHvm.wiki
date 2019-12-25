@@ -1,4 +1,4 @@
-# 1. Connect and Configure
+# 1. Connect and Configure ESP-LyraT-Mini board
 ## 1.1 Connect to PC
 ESP-LyraT-Mini Development Board use USB 5V as power supply, just connect the board's POWER port to PC's USB port by MiniUSB cable is OK. Push POWER switch to "ON", you should see red power light up.
 ## 1.2 Install USB driver
