@@ -27,21 +27,21 @@ Right-click on your project tree in left view, select Josh VM->Application Downl
 When click "download", as shown below, input your COM port name (e.g. COM4 in my case). 
  ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/8.png)
 Click OK button, Console view in the PC will show some trace log, and when downloading finished, it'll finally reminder to reset the board.
-![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/8.png)
+
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/9.png)
 
 ### 2.1.4 Application Run
 Right-click on your project tree in left view, select Josh VM->Application Run, open Run dialog window.
- 
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/10.png)
 Input the COM port name which the board connected (e.g. COM4) and main class name (in this case, the main class name is automatically selected by IDE), click OK button, the console will show up a message to wait the device reset. Now press RESET button on the board (if no response, press RESET then BOOT on the board). If the application run correctly, console will show up the result: "Hello World!".
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/11.png)
 ## 2.2 Import Demo Applications
 ### 2.2.1 Select demo package to be imported
 From File menu, select Import…
 Select "General->Existing Projects into Workspace", click "next".
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/12.png)
 Import as Directory or Archive. To import the demo packages which shipped along with SDK, use "Select archive file:", choose the demo package file to be imported, then "finish"
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/13.png)
  
 ### 2.2.2 Select Board Configuration
 Right-click the just imported project in Project View in the left, select "Properties"
@@ -49,7 +49,7 @@ In pop-up window, select "Josh Standalone" from left tree view.
 Lookup ESP32_JOSHKIT in the right Configurations list. If there's not, click "Add…" button.
 (Ignore this step if ESP32_JOSHKIT already appears in the list) In pop-up window, select "Josh Device SDK", and Device select "ESP32_JOSHKIT", then click Finish.
 Check the checkbox of ESP32_JOSHKIT, then click "OK"
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/14.png)
 ### 2.2.3 Download Application
 Same as 2.1.3
 ### 2.2.4 Application Run
@@ -59,11 +59,11 @@ Same as 2.1.4
  https://file.joshvm.com/resource/other/properties.ini
 ### 2.3.2 Edit configuration file:
 Open and edit properties.ini, find system.network.wifi.ssid and system.network.wifi.password, replace values with your WIFI configuration
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/15.png)
 ### 2.3.3 
 Right-click the project in left view, select "Josh VM->Property Download". (Note: If there's not Property Download in the menu, please confirm that your Board Configuration is "ESP32_JOSHKIT")
  
-
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/16.png)
 In Download dialog window, input COM port name which the board connected to, and click "Browse" to select the properties.ini file, which has just been edited with correct WIFI configuration. Then click "OK". The console will show up message to wait board reset. Press RESET button on the board and wait for downloading finish message in the console.
  
 Don’t have to download properties.ini again, until WIFI configuration need to be changed.
