@@ -3,21 +3,24 @@
 ESP-LyraT-Mini Development Board use USB 5V as power supply, just connect the board's POWER port to PC's USB port by MiniUSB cable is OK. Push POWER switch to "ON", you should see red power light up.
 ## 1.2 Install USB driver
 Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers to download correct version of USB driver. After installation, the COM port should be seen in PC's Control Panel -> Device Manager.
- 
- 
+
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/2.png)
 # 2. Download and run demo application
 ## 2.1 Open JoshVMStudio to create HelloWorld project as instructions below:
 ### 2.1.1 Create "Standalone" project. 
 In the Left View, right-click and select "New->Standalone" to create new project. As below:
- 
+
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/3.png)
 Input your project name (e.g. HelloWorld) in "Project name" input box, and click "Add" to add Configuration.
- 
+
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/4.png)
+
 In the pop-up Add Configuration window, select "Josh Device SDK" and "ESP32_JOSHKIT" device.
 
- 
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/5.png)
 ### 2.1.2 Write your code.
 In the left view, double click src and default package in the generated project, find and open YourProjectName.java. Write down just 1 line code to output "Hello World!" in main() method of this .java file: System.out.println(“Hello World!”);
- 
+![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/6.png)
 ### 2.1.3 Application Download
 Right-click on your project tree in left view, select Josh VM->Application Download item, open download dialog window.
  
