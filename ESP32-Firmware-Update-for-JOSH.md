@@ -34,4 +34,4 @@ Click START button in your PC Flash Download Tool, then on the board, press and 
 If download successfully finished, there's "FINISH" is showed in Flash Download Tool. 
 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/fw/6.png)
-### For next step, please refer to [JOSH ESP32 Application Development ]Guide(https://github.com/JOSHDevel/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide)
+### For next step, please refer to [JOSH ESP32 Application Development Guide](https://github.com/JOSHDevel/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide)
