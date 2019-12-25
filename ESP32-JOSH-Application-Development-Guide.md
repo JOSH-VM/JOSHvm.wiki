@@ -42,25 +42,29 @@ Select "General->Existing Projects into Workspace", click "next".
  ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/12.png)
 Import as Directory or Archive. To import the demo packages which shipped along with SDK, use "Select archive file:", choose the demo package file to be imported, then "finish"
  ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/13.png)
- 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/14.png)
+
 ### 2.2.2 Select Board Configuration
 Right-click the just imported project in Project View in the left, select "Properties"
 In pop-up window, select "Josh Standalone" from left tree view.
+
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/15.png)
+
 Lookup ESP32_JOSHKIT in the right Configurations list. If there's not, click "Add…" button.
 (Ignore this step if ESP32_JOSHKIT already appears in the list) In pop-up window, select "Josh Device SDK", and Device select "ESP32_JOSHKIT", then click Finish.
 Check the checkbox of ESP32_JOSHKIT, then click "OK"
- ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/14.png)
+
 ### 2.2.3 Download Application
 Same as 2.1.3
 ### 2.2.4 Application Run
 Same as 2.1.4
 ## 2.3 Setup WIFI
-### 2.3.1 Download sample configuration file properties.ini from:
+### 2.3.1 Download sample configuration file properties.ini from
  https://file.joshvm.com/resource/other/properties.ini
 ### 2.3.2 Edit configuration file:
 Open and edit properties.ini, find system.network.wifi.ssid and system.network.wifi.password, replace values with your WIFI configuration
- ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/15.png)
-### 2.3.3 
+ ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/16.png)
+### 2.3.3 Download configuration file to the board
 Right-click the project in left view, select "Josh VM->Property Download". (Note: If there's not Property Download in the menu, please confirm that your Board Configuration is "ESP32_JOSHKIT")
  
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/16.png)
