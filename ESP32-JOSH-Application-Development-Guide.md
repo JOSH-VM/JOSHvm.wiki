@@ -32,6 +32,7 @@ Click OK button, Console view in the PC will show some trace log, and when downl
 
 ### 2.1.4 Application Run
 Right-click on your project tree in left view, select Josh VM->Application Run, open Run dialog window.
+
  ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/10.png)
 Input the COM port name which the board connected (e.g. COM4) and main class name (in this case, the main class name is automatically selected by IDE), click OK button, the console will show up a message to wait the device reset. Now press RESET button on the board (if no response, press RESET then BOOT on the board). If the application run correctly, console will show up the result: "Hello World!".
  ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/11.png)
