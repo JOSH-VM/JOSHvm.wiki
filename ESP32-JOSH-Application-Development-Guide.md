@@ -1,7 +1,9 @@
 # 0. Download and install JOSH Application IDE - JOSHVM Studio (Win32 only)
-## 0.1 Download IDE from [here](https://file.joshvm.com/resource/studio/JoshVM_win32-1.1.10.v20191212.zip), then unzip to any directory on your Windows PC to install.
+## 0.1 Download JOSHVM Studio
+Download IDE from [here](https://file.joshvm.com/resource/studio/JoshVM_win32-1.1.10.v20191212.zip), then unzip to any directory on your Windows PC to install.
 * NOTE: The install path name of JOSH Application IDE (JOSHVM Studio) should NOT contain any space or Chinese characters.
-## 0.2 To open JOSH IDE, go to IDE install directory, find Studio/JoshVMStudio.exe, and run it.
+## 0.2 Open JOSHVM Studio
+To open JOSH IDE, go to IDE install directory, find Studio/JoshVMStudio.exe, and run it.
 # 1. Connect and Configure ESP-LyraT-Mini board
 ## 1.1 Connect to PC
 ESP-LyraT-Mini Development Board use USB 5V as power supply, just connect the board's POWER port to PC's USB port by MiniUSB cable is OK. Push POWER switch to "ON", you should see red power light up.
