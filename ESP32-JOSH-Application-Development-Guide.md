@@ -1,3 +1,7 @@
+# 0. Download and install JOSH Application IDE - JOSHVM Studio (Win32 only)
+## 0.1 Download IDE from [here](https://file.joshvm.com/resource/studio/JoshVM_win32-1.1.10.v20191212.zip), then unzip to any directory on your Windows PC to install.
+* NOTE: The install path name of JOSH Application IDE (JOSHVM Studio) should NOT contain any space or Chinese characters.
+## 0.2 To open JOSH IDE, go to IDE install directory, find Studio/JoshVMStudio.exe, and run it.
 # 1. Connect and Configure ESP-LyraT-Mini board
 ## 1.1 Connect to PC
 ESP-LyraT-Mini Development Board use USB 5V as power supply, just connect the board's POWER port to PC's USB port by MiniUSB cable is OK. Push POWER switch to "ON", you should see red power light up.
@@ -6,7 +10,7 @@ Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bri
 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/2.png)
 # 2. Download and run demo application
-## 2.1 Open JoshVMStudio to create HelloWorld project as instructions below:
+## 2.1 In JOSH Application IDE (JoshVMStudio), create HelloWorld project as instructions below:
 ### 2.1.1 Create "Standalone" project. 
 In the Left View, right-click and select "New->Standalone" to create new project. As below:
 
