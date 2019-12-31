@@ -12,9 +12,9 @@ Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bri
 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/2.png)
 # 2. Download and run demo application
-## 2.1 In JOSH Application IDE (JoshVMStudio), create HelloWorld project as instructions below:
+## 2.1 Create HelloWorld project
 ### 2.1.1 Create "Standalone" project. 
-In the Left View, right-click and select "New->Standalone" to create new project. As below:
+Open JOSH Application IDE (JoshVMStudio), in the Left View, right-click and select "New->Standalone" to create new project. As below:
 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/3.png)
 Input your project name (e.g. HelloWorld) in "Project name" input box, and click "Add" to add Configuration.
