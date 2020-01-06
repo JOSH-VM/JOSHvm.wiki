@@ -4,3 +4,5 @@ To make your ESP32 development board support programming in Java, you need updat
 # JOSH ESP32 Application Developement Guide
 After JOSH firmware updated, you can start to develop ESP32 application in Java:
 [Click here](https://github.com/JOSHDevel/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide)
+# Building JOSH ESP32 from source code:
+Building instructions [Click here](https://github.com/JOSHDevel/JOSHVM/wiki/JOSH-ESP32-Building-Instructions-(Linux-host))
