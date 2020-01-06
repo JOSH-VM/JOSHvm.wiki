@@ -4,11 +4,18 @@ Download IDE from [here](https://file.joshvm.com/resource/studio/JoshVM_win32-1.
 * NOTE: The install path name of JOSH Application IDE (JOSHVM Studio) should NOT contain any space or Chinese characters.
 ## 0.2 Open JOSHVM Studio
 To open JOSH IDE, go to IDE install directory, find Studio/JoshVMStudio.exe, and run it.
-# 1. Connect and Configure ESP-LyraT-Mini board
+# 1. Connect and Configure ESP32 development board
 ## 1.1 Connect to PC
-ESP-LyraT-Mini Development Board use USB 5V as power supply, just connect the board's POWER port to PC's USB port by MiniUSB cable is OK. Push POWER switch to "ON", you should see red power light up.
+ESP32 Development Board (ESP-LyraT-Mini or WROVERKIT) use USB 5V as power supply, just connect the board's POWER port to PC's USB port by MiniUSB cable is OK. Push POWER switch to "ON", you should see red power light up.
 ## 1.2 Install USB driver
-Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers to download correct version of USB driver. After installation, the COM port should be seen in PC's Control Panel -> Device Manager.
+
+**LyraT-Mini board:**
+Go to https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers to download correct version of USB driver. 
+
+**WROVERKIT**
+Go to http://www.ftdichip.com/Drivers/VCP.htm to download correct version of USB driver. 
+
+After installation, the COM port should be seen in PC's Control Panel -> Device Manager.
 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/appdev/2.png)
 # 2. Download and run demo application
@@ -91,7 +98,7 @@ Don’t have to download properties.ini again, until WIFI configuration need to 
 ## 3.1 SocketDemo : https://file.joshvm.com/resource/sample/SocketDemo.zip
 ## 3.2 FileDemo: https://file.joshvm.com/resource/sample/FileDemo.zip
 ## 3.3 GPIODemo: https://file.joshvm.com/resource/sample/GpioDemo.zip
-## 3.4 AudioDemo: https://file.joshvm.com/resource/sample/AudioDemo.zip
-## 3.5 MediaDemo(Need SD card): https://file.joshvm.com/resource/sample/MediaDemo.zip
-## 3.6 WakeupDemo: https://file.joshvm.com/resource/sample/WackUpDemo.zip
-## 3.7 AISpeechDemo (TTS, Weather ask&answer, Light Control by speech. In Chinese only): https://file.joshvm.com/resource/sample/JoshAiSpeech.zip
+## 3.4 AudioDemo (LyraT-Mini only): https://file.joshvm.com/resource/sample/AudioDemo.zip
+## 3.5 MediaDemo (LyraT-Mini only. Need SD card): https://file.joshvm.com/resource/sample/MediaDemo.zip
+## 3.6 WakeupDemo(LyraT-Mini only): https://file.joshvm.com/resource/sample/WackUpDemo.zip
+## 3.7 AISpeechDemo (LyraT-Mini only. TTS, Weather ask&answer, Light Control by speech. In Chinese only): https://file.joshvm.com/resource/sample/JoshAiSpeech.zip
