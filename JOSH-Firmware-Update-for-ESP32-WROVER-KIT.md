@@ -14,7 +14,7 @@ Unzip the downloaded file, get folder "flash_download_tools", enter this folder 
 # 4. Choose EP32 DownloadTool, click it. 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/fw/2.png)
 # 5. Configure flash download options:
-First click [this link](https://file.joshvm.com/resource/firmware/ESP-LyraT-Mini_v1.0.1.zip), to download JOSH required firmware package, unzip to get 4 .bin files. 
+First click [this link](https://file.joshvm.com/resource/firmware/ESP-WROVER-KIT_v1.0.0.tar.gz), to download JOSH required firmware package, unzip to get 4 .bin files. 
 ## 5.1 Specify Flash address:
 * bootloader.bin flash to 0x1000
 * joshvm.bin flash to 0x10000
