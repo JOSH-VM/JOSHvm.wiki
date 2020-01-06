@@ -62,6 +62,7 @@ The openjdk should be found in ~/java-se-7u75-ri
 ## 3.1 Build JOSHVM libraries for WROVERKIT board
 Firstly, set the building environment variables and cross-compiling tools path:
 
+	export IDF_PATH=~/esp-idf_v4.0
 	source ~/esp-idf_v4.0/export.sh
 
 To confirm the correct version of toolchain is using, type:
