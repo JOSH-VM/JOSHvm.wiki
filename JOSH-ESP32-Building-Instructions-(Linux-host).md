@@ -1,13 +1,15 @@
 # 1. Setup ESP32 building environment
 ## 1.1 Linux setup
-    JOSH ESP32 could be built in Linux host (Windows building is also possible and instruction will be updated later). All the building instructions below has been tested on Ubuntu Linux 16.04 LTS 64-bit Desktop.
-	According to ESP32 official guide, firstly need to update and install ESP32 toolchain dependent packages:
+JOSH ESP32 could be built in Linux host (Windows building is also possible and instruction will be updated later). All the building instructions below has been tested on Ubuntu Linux 16.04 LTS 64-bit Desktop.
+According to ESP32 official guide, firstly need to update and install ESP32 toolchain dependent packages:
+
 	`sudo apt-get update`
 	`sudo apt-get install git wget flex bison gperf python python-pip python-setuptools python-serial python-click python-cryptography python-future python-pyparsing python-pyelftools cmake ninja-build ccache libffi-dev libssl-dev`
 	`sudo apt-get install libncurses5-dev`
 	`Because JOSH building needs Linux GNU 32bit toolchain as well, libg++-multilib is required:`
 	`sudo apt-get install g++-multilib`
-	**Note: Permission issues /dev/ttyUSB0. With some Linux distributions you may get the Failed to open port /dev/ttyUSB0 error message when flashing the ESP32. This can be solved by adding the current user to the dialout group, please refer to: https://docs.espressif.com/projects/esp-idf/en/stable/get-started/establish-serial-connection.html#linux-dialout-group**
+
+**Note: Permission issues /dev/ttyUSB0. With some Linux distributions you may get the Failed to open port /dev/ttyUSB0 error message when flashing the ESP32. This can be solved by adding the current user to the dialout group, please refer to: https://docs.espressif.com/projects/esp-idf/en/stable/get-started/establish-serial-connection.html#linux-dialout-group**
 ## 1.2 Install ESP32-IDF & cross-compiling toolchain
 	JOSH ESP32 building will keep updating with recent release of ESP32-IDF (currently v4.0), use below instructions to get the source:
 	`cd ~`
