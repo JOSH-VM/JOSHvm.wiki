@@ -11,50 +11,71 @@ According to ESP32 official guide, firstly need to update and install ESP32 tool
 
 **Note: Permission issues /dev/ttyUSB0. With some Linux distributions you may get the Failed to open port /dev/ttyUSB0 error message when flashing the ESP32. This can be solved by adding the current user to the dialout group, please refer to: https://docs.espressif.com/projects/esp-idf/en/stable/get-started/establish-serial-connection.html#linux-dialout-group**
 ## 1.2 Install ESP32-IDF & cross-compiling toolchain
-	JOSH ESP32 building will keep updating with recent release of ESP32-IDF (currently v4.0), use below instructions to get the source:
+JOSH ESP32 building will keep updating with recent release of ESP32-IDF (currently v4.0), use below instructions to get the source:
+
 	`cd ~`
 	`git clone https://github.com/espressif/esp-idf.git esp-idf_v4.0`
 	`cd esp-idf_v4.0`
 	`git checkout release/v4.0`
 	`git submodule update --init --recursive`
-	Now run install.sh to install target toolchain:
+
+Now run install.sh to install target toolchain:
+
 	`./install.sh`
-	If you only want to build JOSH for ESP32-WROVERKIT development board, you can now skip the next section (1.3) and directly go to section 1.4. If you need to build JOSH for ESP32-LyraT-Mini board, please go ahead.
+
+If you only want to build JOSH for ESP32-WROVERKIT development board, you can now skip the next section (1.3) and directly go to section 1.4. If you need to build JOSH for ESP32-LyraT-Mini board, please go ahead.
 ## 1.3 Install ESP32-ADF & toolchain
-	JOSH ESP32 support both ESP32-WROVERKIT and ESP32-LyraT-Mini board, which the later one support Audio recording and playing. To support Audio functions, you will need ESP32-LyraT-Mini board and ESP-ADF installed on your building host. Furthermore, you will find that you have to install different version of target toolchain from ESP-IDF building.
+JOSH ESP32 support both ESP32-WROVERKIT and ESP32-LyraT-Mini board, which the later one support Audio recording and playing. To support Audio functions, you will need ESP32-LyraT-Mini board and ESP-ADF installed on your building host. 
+Furthermore, you will find that you have to install different version of target toolchain from ESP-IDF building.
+
 	`cd ~`
 	`git clone https://github.com/ruitaomu/esp-adf_JOSHVM.git esp-adf_JOSHVM`
 	`cd esp-adf_JOSHVM`
 	`git checkout esp-adf_JOSHVM_beta2`
 	`git submodule update --init --recursive`
-	This is a patched version of ADF for JOSHVM building.
-	Because ADF must building with lower version of compiler, a older toolchain should be installed.
+
+This is a patched version of ADF for JOSHVM building.
+Because ADF must building with lower version of compiler, a older toolchain should be installed.
+
 	`cd ~`
 	`wget https://dl.espressif.com/dl/xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz`
 	`tar xzvf xtensa-esp32-elf-linux64-1.22.0-80-g6c4433a-5.2.0.tar.gz`
+
 ## 1.4 Download JDK
-	Building JOSH requires JDK installed. Download JDK 7 from java.net:
+Building JOSH requires JDK installed. Download JDK 7 from java.net:
+
 	`cd ~`
 	`wget https://download.java.net/openjdk/jdk7u75/ri/openjdk-7u75-b13-linux-x64-18_dec_2014.tar.gz`
 	`tar xzvf openjdk-7u75-b13-linux-x64-18_dec_2014.tar.gz`
-	The openjdk should be found in ~/java-se-7u75-ri
+
+The openjdk should be found in ~/java-se-7u75-ri
 # 2. Get JOSHVM source code:
+
 	`cd ~`
 	`git clone https://github.com/JOSHDevel/JOSHVM.git`
+
 # 3. Build JOSHVM ESP32 for WROVERKIT board
 **NOTE: If you only want to build JOSH ESP32 for LyraT-Mini board, just skip this step and go to Section 4**
 ## 3.1 Build JOSHVM libraries for WROVERKIT board
-	Firstly, set the building environment variables and cross-compiling tools path:
+Firstly, set the building environment variables and cross-compiling tools path:
+
 	`source ~/esp-idf_v4.0/export.sh`
-	To confirm the correct version of toolchain is using, type:
+
+To confirm the correct version of toolchain is using, type:
+
 	`xtensa-esp32-elf-gcc -v`
-	At the bottom of output it should be shown as:
+
+At the bottom of output it should be shown as:
 	gcc version 8.2.0 (crosstool-NG esp-2019r2)
-	Then build JOSHVM:
+Then build JOSHVM:
+
 	`cd ~/JOSHVM`
-	Use your text editor to open build-esp32-linux.sh, find the two lines like this:
-	> TARGET_BOARD=ESP_WROVER
-> 	#TARGET_BOARD=ESP_MINI
+
+Use your text editor to open build-esp32-linux.sh, find the two lines like this:
+
+> TARGET_BOARD=ESP_WROVER
+> #TARGET_BOARD=ESP_MINI
+
 	To build JOSHVM for WROVERKIT, the two line should be like above, to make it select ESP_WROVER building. Then save it.
 	In ~/JOSHVM directory, type
 	`./build-esp32-linux.sh -J ~/java-se-7u75-ri -C -I`
