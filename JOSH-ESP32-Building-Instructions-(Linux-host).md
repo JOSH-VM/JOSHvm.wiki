@@ -3,14 +3,14 @@
 JOSH ESP32 could be built in Linux host (Windows building is also possible and instruction will be updated later). All the building instructions below has been tested on Ubuntu Linux 16.04 LTS 64-bit Desktop.
 According to ESP32 official guide, firstly need to update and install ESP32 toolchain dependent packages:
 
-`sudo apt-get update`
+	sudo apt-get update
 
-`sudo apt-get install git wget flex bison gperf python python-pip python-setuptools python-serial python-click python-cryptography python-future python-pyparsing python-pyelftools cmake ninja-build ccache libffi-dev libssl-dev`
+	sudo apt-get install git wget flex bison gperf python python-pip python-setuptools python-serial python-click python-cryptography python-future python-pyparsing python-pyelftools cmake ninja-build ccache libffi-dev libssl-dev
 
-`sudo apt-get install libncurses5-dev`
+	sudo apt-get install libncurses5-dev
 
 Because JOSH building needs Linux GNU 32bit toolchain as well, libg++-multilib is required:
-`sudo apt-get install g++-multilib`
+	sudo apt-get install g++-multilib
 
 **Note: Permission issues /dev/ttyUSB0. With some Linux distributions you may get the Failed to open port /dev/ttyUSB0 error message when flashing the ESP32. This can be solved by adding the current user to the dialout group, please refer to: https://docs.espressif.com/projects/esp-idf/en/stable/get-started/establish-serial-connection.html#linux-dialout-group**
 ## 1.2 Install ESP32-IDF & cross-compiling toolchain
@@ -77,7 +77,7 @@ Then build JOSHVM:
 Use your text editor to open build-esp32-linux.sh, find the two lines like this:
 
 > TARGET_BOARD=ESP_WROVER
-
+>
 > #TARGET_BOARD=ESP_MINI
 
 To build JOSHVM for WROVERKIT, the two line should be like above, to make it select ESP_WROVER building. Then save it.
@@ -85,16 +85,16 @@ In ~/JOSHVM directory, type
 	./build-esp32-linux.sh -J ~/java-se-7u75-ri -C -I
 ## 3.2 Build JOSHVM ESP32 WROVERKIT binary image
 
-`cd ~/JOSHVM/build_ext/board/esp32_WROVER/joshvm`
+	cd ~/JOSHVM/build_ext/board/esp32_WROVER/joshvm
 
 Connect WROVERKIT development board to you Linux USB port, you should see the port /dev/ttyUSB1. That's the port to be flashed. Then download JOSH image to the board by:
 	
-`make flash`
+	make flash
 
 If you have met permission problem to access this port, please refer to the link in section 1.1 to resolve it.
 If make complains that it can't find /dev/ttyUSB1, please use
 
-	_ls /dev/ttyUSB*_
+_ls /dev/ttyUSB*_
 
 to ensure if it's there. If not, try to unplug and plug the board again to USB port. Or, it may happen to be shown as other ttyUSBx port. In this case you will need to reconfig USB port name by:
 
@@ -114,7 +114,7 @@ Firstly, set the building environment variables and cross-compiling tools path:
 
 To confirm the correct version of toolchain is using, type:
 	
-`xtensa-esp32-elf-gcc -v`
+	xtensa-esp32-elf-gcc -v
 
 At the bottom of output it should be shown as:
 
@@ -122,12 +122,12 @@ _gcc version 5.2.0_
 
 Then build JOSHVM:
 
-`cd ~/JOSHVM`
+	cd ~/JOSHVM
 
 Use your text editor to open build-esp32-linux.sh, find the two lines like this:
 
 > #TARGET_BOARD=ESP_WROVER
-
+>
 > TARGET_BOARD=ESP_MINI
 
 To build JOSHVM for LyraT-Mini, the two line should be like above, to make it select ESP_MINI building. Then save it.
@@ -144,11 +144,11 @@ Connect LyraT-Mini development board to you Linux USB port, you should see the p
 If you have met permission problem to access this port, please refer to the link in section 1.1 to resolve it.
 If make complains that it can't find /dev/ttyUSB1, please use
 
-	_ls /dev/ttyUSB*_
+_ls /dev/ttyUSB*_
 
 to ensure if it's there. If not, try to unplug and plug the board again to USB port. Or, it may happen to be shown as other ttyUSBx port. In this case you will need to reconfig USB port name by:
 	
-`make menuconfig`
+	make menuconfig
 
 Find Serial flasher config ---> Default serial port, to change it to the correct port name.
 
