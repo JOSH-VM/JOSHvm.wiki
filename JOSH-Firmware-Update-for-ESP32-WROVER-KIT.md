@@ -15,13 +15,13 @@ Unzip the downloaded file, get folder "flash_download_tools", enter this folder 
 ![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/fw/2.png)
 # 5. Configure flash download options:
 First click [this link](https://file.joshvm.com/resource/firmware/ESP-LyraT-Mini_v1.0.1.zip), to download JOSH required firmware package, unzip to get 4 .bin files. 
-![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/fw/4.png)
 ## 5.1 Specify Flash address:
 * bootloader.bin flash to 0x1000
 * joshvm.bin flash to 0x10000
 * partitions.bin flash to 0x8000
 * unsecadb.bin flash to 0x2a0000
-Note: Don't forget to check the checkboxes in front of each flash option item
+
+**Note: Don't forget to check the checkboxes in front of each flash option item**
 ## 5.2 Choose configurations:
 * CrystalFreq set to 40MHz
 * SPI SPEED set to 40MHz
