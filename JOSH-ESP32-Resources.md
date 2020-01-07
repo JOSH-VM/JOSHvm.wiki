@@ -1,5 +1,5 @@
 # Firmware update:
-To make your ESP32 development board support programming in Java, you need update JOSH firmware into the board at first:
+To make your ESP32 development board ready to support programming in Java, you need update JOSH firmware into the board at first:
 *  LyraT-Mini board JOSH firmware binary update guide: [Click here](https://github.com/JOSHDevel/JOSHVM/wiki/JOSH-Firmware-Update-for-ESP32-LyrT-Mini)
 *  WROVER-KIT board JOSH firmware binary update guide: [Click here](https://github.com/JOSHDevel/JOSHVM/wiki/JOSH-Firmware-Update-for-ESP32-WROVER-KIT)
 # JOSH Application Developement Guide
