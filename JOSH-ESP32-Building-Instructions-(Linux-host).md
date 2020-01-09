@@ -132,8 +132,12 @@ Use your text editor to open build-esp32-linux.sh, find the two lines like this:
 > TARGET_BOARD=ESP_MINI
 
 To build JOSHVM for LyraT-Mini, the two line should be like above, to make it select ESP_MINI building. Then save it.
-In ~/JOSHVM directory, type
+
+Now let's start building JOSHVM:
+
+	cd ~/JOSHVM
 	./build-esp32-linux.sh -J ~/java-se-7u75-ri -C -I
+
 ## 4.2 Build JOSHVM ESP32 LyraT-Mini binary image
 
 	cd ~/JOSHVM/build_ext/board/esp32_MINI/joshvm
