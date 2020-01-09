@@ -15,7 +15,7 @@ Because JOSH building needs Linux GNU 32bit toolchain as well, libg++-multilib i
 
 **Note: Permission issues /dev/ttyUSB0. With some Linux distributions you may get the Failed to open port /dev/ttyUSB0 error message when flashing the ESP32. This can be solved by adding the current user to the dialout group, please refer to: https://docs.espressif.com/projects/esp-idf/en/stable/get-started/establish-serial-connection.html#linux-dialout-group**
 ## 1.2 Install ESP32-IDF & cross-compiling toolchain
-**If you only want to build JOSH for ESP32-LyraT-Mini development board, you can now skip the this section (1.2) and directly go to section 1.3. If you need to build JOSH for ESP32-WROVERKIT board, please go ahead.
+**If you only want to build JOSH for ESP32-LyraT-Mini development board, you can now skip the this section (1.2) and directly go to section 1.3. If you need to build JOSH for ESP32-WROVERKIT board, please go ahead.**
 
 JOSH ESP32 building will keep updating with recent release of ESP32-IDF (currently v4.0), use below instructions to get the source:
 
@@ -30,7 +30,7 @@ Now run install.sh to install target toolchain:
 	./install.sh
 
 ## 1.3 Install ESP32-ADF & toolchain
-**NOTE:If you don't need to build JOSH for ESP32-LyraT-Mini development board, you can now skip the this section (1.3) and directly go to section 1.4. If you need to build JOSH for ESP32-LyraT-Mini board, please go ahead.
+**NOTE:If you don't need to build JOSH for ESP32-LyraT-Mini development board, you can now skip the this section (1.3) and directly go to section 1.4. If you need to build JOSH for ESP32-LyraT-Mini board, please go ahead.**
 
 JOSH ESP32 support both ESP32-WROVERKIT and ESP32-LyraT-Mini board, which the later one support Audio recording and playing. To support Audio functions, you will need ESP32-LyraT-Mini board and ESP-ADF installed on your building host. 
 Furthermore, you will find that you have to install different version of target toolchain from ESP-IDF building.
