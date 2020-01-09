@@ -1,6 +1,6 @@
 # 0. Download and install JOSH Application IDE - JOSHVM Studio (Win32 only)
 ## 0.1 Download JOSHVM Studio
-To download JOSHVM Studio IDE, find the download link of _**JoshVMStudio**_ from [here](https://doc.joshvm.com/resource/index), then download and unzip it to any directory on your Windows PC to install.
+To download JOSHVM Studio IDE, find the download link of _**JoshVMStudio**_ from [here](https://doc.joshvm.com/resource/), then download the latest version and unzip it to any directory on your Windows PC to install.
 * **NOTE:** The install path name of JOSH Application IDE (JOSHVM Studio) **SHOULD NOT** contain any space or Chinese characters.
 ## 0.2 Open JOSHVM Studio
 To open JOSH IDE, go to IDE install directory, find Studio/JoshVMStudio.exe, and run it.
