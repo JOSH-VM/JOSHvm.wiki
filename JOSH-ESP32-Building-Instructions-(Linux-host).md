@@ -10,6 +10,7 @@ According to ESP32 official guide, firstly need to update and install ESP32 tool
 	sudo apt-get install libncurses5-dev
 
 Because JOSH building needs Linux GNU 32bit toolchain as well, libg++-multilib is required:
+
 	sudo apt-get install g++-multilib
 
 **Note: Permission issues /dev/ttyUSB0. With some Linux distributions you may get the Failed to open port /dev/ttyUSB0 error message when flashing the ESP32. This can be solved by adding the current user to the dialout group, please refer to: https://docs.espressif.com/projects/esp-idf/en/stable/get-started/establish-serial-connection.html#linux-dialout-group**
