@@ -1,7 +1,7 @@
 # 0. Download and install JOSH Application IDE - JOSHVM Studio (Win32 only)
 ## 0.1 Download JOSHVM Studio
-Download IDE from [here](https://file.joshvm.com/resource/studio/JoshVM_win32-1.1.10.v20191212.zip), then unzip to any directory on your Windows PC to install.
-* NOTE: The install path name of JOSH Application IDE (JOSHVM Studio) should NOT contain any space or Chinese characters.
+To download JOSHVM Studio IDE, find the download link of _**JoshVMStudio**_ from [here](https://doc.joshvm.com/resource/index), then download and unzip it to any directory on your Windows PC to install.
+* **NOTE:** The install path name of JOSH Application IDE (JOSHVM Studio) **SHOULD NOT** contain any space or Chinese characters.
 ## 0.2 Open JOSHVM Studio
 To open JOSH IDE, go to IDE install directory, find Studio/JoshVMStudio.exe, and run it.
 # 1. Connect and Configure ESP32 development board
