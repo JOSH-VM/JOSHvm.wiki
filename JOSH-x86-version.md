@@ -7,7 +7,7 @@ JOSH could run on x86 arch systems (Linux i386 or Windows x86), for using as emu
  git clone https://github.com/JOSH-VM/JOSHVM.git
  cd JOSHVM
  chmod a+x ./build-linux-i386-cldc.sh
- ./build-linux-i386-cldc.sh -J ${YOUR_JDK_DIR}
+ ./build-linux-i386-cldc.sh -C -J ${YOUR_JDK_DIR}
 ```
 YOUR_JDK_DIR is JDK installing path on your machine, in my case it's /usr/lib/jvm/java-8-openjdk-amd64.
 **Not tested building with JDK version > 1.9, always use 1.8 or early JDK version to build JOSH.**
