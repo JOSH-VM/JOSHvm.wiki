@@ -15,8 +15,8 @@ YOUR_JDK_DIR is JDK installing path on your machine, in my case it's /usr/lib/jv
 After building, try helloworld demo in test directory:
 ```
 cd test/helloworld
-JDK_DIR=${_YOUR_JDK_DIR_} make
-JDK_DIR=${_YOUR_JDK_DIR_} make run
+JDK_DIR=${YOUR_JDK_DIR} make
+JDK_DIR=${YOUR_JDK_DIR} make run
 ```
 Again, YOUR_JDK_DIR is JDK installing path on your machine.
 
