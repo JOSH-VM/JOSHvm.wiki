@@ -2,7 +2,7 @@ Before using JOSH on ESP-LyraT-Mini Development Board, firmware updating is requ
 # 1. Install USB driver, click link as below:
 https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
 Download correct driver file according to your Windows version and install. 
-![](https://github.com/JOSHDevel/JOSHVM/blob/master/web/img/fw/1.png)
+![](https://github.com/JOSH-VM/JOSHVM/blob/master/web/img/fw/1.png)
 # 2. Download ESP32 Flash Download Tool from Espressif official site:
 https://www.espressif.com/en/products/hardware/esp-wrover-kit/resources
 
@@ -34,4 +34,4 @@ Click START button in your PC Flash Download Tool, then on the board, press and 
 If download successfully finished, there's "FINISH" is showed in Flash Download Tool. 
 
 ![](https://github.com/JOSH-VM/JOSHVM/blob/master/web/img/fw/6.png)
-### For next step, please refer to [JOSH ESP32 Application Development Guide](https://github.com/JOSHDevel/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide)
+### For next step, please refer to [JOSH ESP32 Application Development Guide](https://github.com/JOSH-VM/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide)
