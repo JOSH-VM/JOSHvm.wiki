@@ -59,7 +59,7 @@ The openjdk should be found in ~/java-se-7u75-ri
 # 2. Get JOSHVM source code:
 
 	cd ~
-	git clone https://github.com/JOSHDevel/JOSHVM.git
+	git clone https://github.com/JOSH-VM/JOSHVM.git
 
 # 3. Build JOSHVM ESP32 for WROVERKIT board
 **NOTE: If you only want to build JOSH ESP32 for LyraT-Mini board, just skip this step and go to Section 4**
@@ -109,7 +109,7 @@ to ensure if it's there. If not, try to unplug and plug the board again to USB p
 
 Find Serial flasher config ---> Default serial port, to change it to the correct port name.
 
-If everthing OK, the JOSH image should now already been flashed to the board. The next step is to verify and try JOSH application programming in **JOSHVMStudio IDE** (https://github.com/JOSHDevel/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide).
+If everthing OK, the JOSH image should now already been flashed to the board. The next step is to verify and try JOSH application programming in **JOSHVMStudio IDE** (https://github.com/JOSH-VM/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide).
 
 # 4. Build JOSHVM ESP32 for LyraT-Mini board
 ## 4.1 Build JOSHVM libraries for LyraT-Mini board
@@ -163,5 +163,5 @@ to ensure if it's there. If not, try to unplug and plug the board again to USB p
 
 Find Serial flasher config ---> Default serial port, to change it to the correct port name.
 
-If everthing OK, the JOSH image should now already been flashed to the board. The next step is to verify and try JOSH application programming in **JOSHVMStudio IDE** (https://github.com/JOSHDevel/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide).
+If everthing OK, the JOSH image should now already been flashed to the board. The next step is to verify and try JOSH application programming in **JOSHVMStudio IDE** (https://github.com/JOSH-VM/JOSHVM/wiki/ESP32-JOSH-Application-Development-Guide).
 	
