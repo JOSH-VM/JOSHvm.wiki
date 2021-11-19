@@ -1,11 +1,24 @@
 # 1. Setup ESP32 building environment
 ## 1.1 Linux setup
 JOSH ESP32 could be built in Linux host (Windows building is also possible and instruction will be updated later). All the building instructions below has been tested on Ubuntu Linux 16.04 LTS 64-bit Desktop.
+Firstly, according to ESP32 official guide, we need to use Python3.6 and later version to install ESP32 toolchain. Because Ubuntu Linux 16.04 LTS doesn't install the new version of Python, so we need to install required Python version manually. We use 3.9.9 currently:
+sudo apt-get update
+cd ~
+wget https://www.python.org/ftp/python/3.9.9/Python-3.9.9.tgz
+tar xzvf Python-3.9.9.tgz
+cd Python-3.9.9
+./configure
+make
+sudo make install
+Then fix the Python symbolic links correctly:
+sudo rm /usr/bin/python
+sudo rm /usr/bin/python3
+ln -s /usr/local/bin/python3.9 /usr/bin/python3
+ln -s /usr/bin/python3 /usr/bin/python
+
 According to ESP32 official guide, firstly need to update and install ESP32 toolchain dependent packages:
 
-	sudo apt-get update
-
-	sudo apt-get install git wget flex bison gperf python python-pip python-setuptools python-serial python-click python-cryptography python-future python-pyparsing python-pyelftools cmake ninja-build ccache libffi-dev libssl-dev
+	sudo apt-get install git wget flex bison gperf cmake ninja-build ccache libffi-dev libssl-dev
 
 	sudo apt-get install libncurses5-dev
 
