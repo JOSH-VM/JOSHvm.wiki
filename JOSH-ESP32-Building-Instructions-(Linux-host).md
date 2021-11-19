@@ -36,8 +36,8 @@ JOSH ESP32 building will keep updating with recent release of ESP32-IDF (current
 
 	cd ~
 	git clone https://github.com/espressif/esp-idf.git esp-idf_v4.0
-	cd esp-idf_v4.0
-	git checkout release/v4.0
+	cd esp-idf_v4.3.1
+	git checkout release/v4.3.1
 	git submodule update --init --recursive
 
 Now run install.sh to install target toolchain:
